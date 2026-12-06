@@ -187,14 +187,19 @@
     "2611.38990",
     "2611.39231",
     "2612.00070",
+    "2612.00273",
     "2612.01033",
+    "2612.01805",
+    "2612.01880",
     "2612.02449",
     "2612.03057",
     "2612.03281",
     "2612.03536",
     "2612.03539",
+    "2612.03662",
     "2612.04508",
     "2612.04864",
+    "2612.05300",
     "2612.05458",
     "2612.05611",
     "2612.05898",
@@ -386,7 +391,12 @@
     "Character of the metamagnetic phase transition of $UTe_2$ near the critical pressure",
     "Spin-Split Weyl States, Multiband Anisotropic Magnetotransport, and Intrinsic Spin Hall Effect in Polar Antiferromagnetic GdGaSi",
     "Magnetic and Electronic Properties of ferromagnetic C15 Laves phases SmX$_{2}$ (X = Rh, Ir) with a Pyrochlore Lattice",
-    "Pressure-induced intrinsic electrical memory in the magnetic semimetal EuCd2P2"
+    "Pressure-induced intrinsic electrical memory in the magnetic semimetal EuCd2P2",
+    "Probing phase robustness and size effect in 2D nanosized copper chalcogenides via in situ tracking",
+    "Thickness-dependent remnant polarization $P_{r}$ ($-P_{r}$) of LiNbO$_{3}$ thin films",
+    "Dielectric Engineering of Rashba Spin-Orbit Coupling at Oxide Interfaces",
+    "Mapping the rich exciton landscape in the layered BiI$_3$: Bright, Dark, and Defect-Bound States",
+    "Stacking disorder and photoluminescence quenching in the two-dimensional hybrid perovskite (PEA)$_2$PbI$_4$ under pressure"
   ],
   "pending": [
     {
@@ -5004,5 +5014,5 @@
       }
     }
   },
-  "last_successful_run": "2026-12-05T08:39:41.915379+00:00"
+  "last_successful_run": "2026-12-06T08:25:22.983102+00:00"
 }
