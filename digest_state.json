@@ -224,10 +224,13 @@
     "2612.10369",
     "2612.10779",
     "2612.11181",
+    "2612.11186",
     "2612.11246",
+    "2612.12002",
     "2612.12360",
     "2612.12384",
     "2612.12788",
+    "2612.12816",
     "2612.12871",
     "2612.13087",
     "2612.13319",
@@ -468,7 +471,10 @@
     "Large electrostrain ~ 1% in thin polycrystalline BaTiO3 piezoceramic without defect dipoles",
     "Period-Engineered HfO$_2$/ZrO$_2$ Nanolaminates for BEOL-Compatible WO$_x$-Integrated Ferroelectric Capacitors",
     "Observation of superlubric sliding ferroelectricity",
-    "Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles"
+    "Composition and Size Control of Magnetic Ordering in Ni-Co-Cu Alloys and Nanoparticles",
+    "Composition-Driven Perpendicular Magnetic Anisotropy in Potentiostatically Electrodeposited $\\mathrm{Co}_{1-x}\\mathrm{Tb}_{x}$ Thin Films",
+    "Atomic scale structure and thermal stability of Ge-Bi-S and Ge-Bi-Sb-S glasses",
+    "Defect-Activated Strong Reverse Saturable Absorption in Nd3+ Doped ZnO-rGO: Role of Defect States and Excited State Absorption Processes"
   ],
   "pending": [
     {
@@ -5717,5 +5723,5 @@
       }
     }
   },
-  "last_successful_run": "2026-12-12T15:14:15.019047+00:00"
+  "last_successful_run": "2026-12-13T14:01:09.726592+00:00"
 }
