@@ -36,6 +36,7 @@
     "10.7566/jpsj.95.125001",
     "10.7566/jpsj.96.013601",
     "10.7566/jpsj.96.013702",
+    "10.7566/jpsj.96.013704",
     "10.7566/jpsj.96.014602",
     "10.7566/jpsj.96.014701",
     "10.7566/jpsj.96.014702",
@@ -260,16 +261,21 @@
     "2612.20398",
     "2612.20410",
     "2612.20417",
+    "2612.20532",
     "2612.20545",
     "2612.21177",
     "2612.23302",
     "2612.23326",
     "2612.23394",
+    "2612.23610",
     "2612.24050",
     "2612.24738",
     "2612.26084",
     "2612.26231",
     "2612.28133",
+    "2612.28527",
+    "2612.29056",
+    "2612.29114",
     "2612.29188"
   ],
   "sent_titles": [
@@ -521,7 +527,13 @@
     "First Direct Evidence for a Structural Phase Transition to a Noncentrosymmetric Polar State in BaIrO 3",
     "Large Magnetostriction and First-order Phase Transition Induced by Ultrahigh Magnetic Fields in V 6 O 13",
     "Pressure disentangles the magnetic crossover and 120-K transport anomaly in the bilayer nickelate La$_3$Ni$_2$O$_7$",
-    "Wide-field two-colour magneto-optical microscopy of altermagnetic domains in α-MnTe"
+    "Wide-field two-colour magneto-optical microscopy of altermagnetic domains in α-MnTe",
+    "Anisotropic Large Cyclotron Masses and Fermi Surfaces in the Itinerant Fe-3 d Based Superconductor YFe 2 Ge 2",
+    "Chiral Phonons Revealed by Scattering Intensity Asymmetry",
+    "Disorder-Driven Conduction and Negative Thermoresistive Behaviour of Manganese-Substituted Brownmillerite: Structural, Topographical, Electrical and Optical Properties",
+    "Domain Dynamics in Ultra-thin van der Waals Layered Ferroelectric CuInP2S6",
+    "Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures",
+    "Mode-Selective Raman Polarization Switching in the Layered Mott Insulator VOCl"
   ],
   "pending": [
     {
@@ -631,6 +643,27 @@
         "topic": "peripheral",
         "score": 3.0,
         "highlight_zh": "通过光激发电荷转移调控二维层状反铁磁体CrPS4的磁交换作用与磁拓扑态。"
+      }
+    },
+    "10.1007/s10853-026-14240-3": {
+      "at": "2026-12-19T05:51:35.465560+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "针对KTaO3/LaTiO3异质结界面铁磁性的纯第一性原理（DFT+U）计算研究。"
       }
     },
     "10.1016/j.jallcom.2026.191190": {
@@ -5498,6 +5531,27 @@
         "highlight_zh": "纯理论模型推导，在奇宇称p波磁体中提出基于Zak相的拓扑半狄拉克金属态与反手性边缘态。"
       }
     },
+    "2612.24362": {
+      "at": "2026-12-19T05:51:35.465560+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "film",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "石墨烯场效应晶体管封装工艺研究，属于电子器件制造而非凝聚态磁性实验。"
+      }
+    },
     "2612.24724": {
       "at": "2026-12-17T06:48:30.466365+00:00",
       "result": {
@@ -5692,6 +5746,27 @@
         "highlight_zh": "钙掺杂钛酸钡无铅压电材料微观结构相演变与压电增强机制的原子尺度计算研究。"
       }
     },
+    "2612.25688": {
+      "at": "2026-12-19T05:51:35.465560+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "针对KTaO3/LaTiO3异质结界面铁磁性的纯第一性原理（DFT+U）计算研究。"
+      }
+    },
     "2612.25734": {
       "at": "2026-12-17T06:48:30.466365+00:00",
       "result": {
@@ -5844,6 +5919,27 @@
         "topic": "core",
         "score": 9.0,
         "highlight_zh": "研究了畸变 kagome 反铁磁体 HoPtSn 的竞争磁相、多重场致变磁转变以及磁输运性质，包含磁化率、比热和高压磁化测量。"
+      }
+    },
+    "2612.26280": {
+      "at": "2026-12-19T05:51:35.465560+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "关于二维材料中自旋轨道矩微观机制的纯理论与第一性原理计算工作。"
       }
     },
     "2612.26348": {
@@ -6627,5 +6723,5 @@
       }
     }
   },
-  "last_successful_run": "2026-12-18T06:04:50.969965+00:00"
+  "last_successful_run": "2026-12-19T05:51:35.465560+00:00"
 }
