@@ -44,6 +44,7 @@
     "10.7566/jpsj.96.014602",
     "10.7566/jpsj.96.014701",
     "10.7566/jpsj.96.014702",
+    "10.7566/jpsj.96.014704",
     "2610.33556",
     "2610.34230",
     "2610.34312",
@@ -296,7 +297,13 @@
     "2612.33304",
     "2612.33566",
     "2612.34129",
-    "2612.34803"
+    "2612.34803",
+    "2612.35467",
+    "2612.35834",
+    "2612.36487",
+    "2612.36694",
+    "2612.36813",
+    "2612.37230"
   ],
   "sent_titles": [
     "Pulsed Laser Deposition of Ferroelectric SrTiO3 Shells Enables Polarization-Controlled Charge Separation in TiO2 Photoanode",
@@ -569,7 +576,14 @@
     "Observation of a Canted Antiferromagnetic Modulation in Cr5Te8 and its Role in Magnetoresistance",
     "Pressure dependence of electronic inhomogeneity and spin correlations in the organic superconductor $β$-(BEDT-TTF)$_{2}$I$_{3}$ probed by $^{13}$C NMR",
     "Enhanced Magnetoelastic Response in the Canted Magnetic State of the Itinerant Magnet Cr$_{2.76}$Te$_4$",
-    "Large Anomalous Hall Response Driven by Antisite Disorder in FeCoNiCrAl High-Entropy Alloys"
+    "Large Anomalous Hall Response Driven by Antisite Disorder in FeCoNiCrAl High-Entropy Alloys",
+    "Magnetoelectric Control of Antiferromagnetic Domains in a PT-Symmetric Cairo Lattice",
+    "Persistent spin dynamics in the disordered kagome lattice antiferromagnet K2Co2Mg3Si12O30",
+    "Competing Double-Q Orders in a Frustrated Tetragonal Antiferromagnet EuGa$_2$Al$_2$",
+    "Enhancement of anomalous Hall effect in electron-doped kagome antiferromagnet Mn$_{3}$Sn",
+    "Intrinsic exchange bias from incoherent intercalant registry in a non-coplanar antiferromagnet",
+    "Nonmagnetic Ground State and Enhanced Low-Temperature Spin–Lattice Relaxation in PrRu 2 In 2 Zn 18 Probed by 115 In Nuclear Quadrupole Resonance",
+    "Two-Dimensional Altermagnetism and Intertwined Orders in the Layered V2Se2O Family"
   ],
   "pending": [
     {
@@ -1025,15 +1039,14 @@
         "highlight_zh": "研究了 V6O13 中 V-V 二聚体自旋单态体系在高达 186 T 超强磁场下的磁致伸缩与场致一级相变。"
       }
     },
-    "10.7566/jpsj.96.014702": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
+    "10.7566/jpsj.96.014704": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
       "result": {
         "experimental": true,
-        "sample_form": "single crystal",
+        "sample_form": "polycrystal",
         "growth_method": "unknown",
         "measurements": [
-          "NMR",
-          "NQR"
+          "NMR"
         ],
         "theta_CW": null,
         "T_order": null,
@@ -1046,7 +1059,7 @@
         "off_topic": false,
         "topic": "adjacent",
         "score": 7.0,
-        "highlight_zh": "通过沿[100]和[110]方向的单轴应变NMR与NQR测量，确定重费米子化合物URu2Si2的隐藏序为反铁磁三十二极矩序。"
+        "highlight_zh": "利用115In NQR测量研究PrRu2In2Zn18的非磁性晶体场基态及多极矩涨落引起的弛豫行为。"
       }
     },
     "2611.07045": {
@@ -1068,6 +1081,27 @@
         "topic": "off_topic",
         "score": 0.0,
         "highlight_zh": "双曲晶格上二维铁磁伊辛模型边界效应的蒙特卡洛数值模拟研究，无真实样品制备。"
+      }
+    },
+    "2611.08037": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "film",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "针对单层FeSe无节点d波超导机制及约瑟夫森扫描隧道显微选择规则的理论微观模型研究。"
       }
     },
     "2611.08582": {
@@ -1154,6 +1188,27 @@
         "highlight_zh": "关于扭转双层铜氧化物中拓扑超导与反铁磁序共存的理论模型与数值计算研究。"
       }
     },
+    "2611.10473": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "关于空穴掺杂铜氧化物伪隙态的文献综述，未包含作者自身制备样品与新的测量数据。"
+      }
+    },
     "2611.10513": {
       "at": "2026-12-22T07:12:59.720881+00:00",
       "result": {
@@ -1175,6 +1230,48 @@
         "highlight_zh": "构建电子铁电体中量子偶极伪自旋交换模型及激发的纯理论研究。"
       }
     },
+    "2611.11267": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "拓扑绝缘体针尖自旋极化扫描隧道显微镜（STM）隧穿电流产生机制的纯理论建模工作。"
+      }
+    },
+    "2611.12224": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "各向异性材料周期光栅中表面激子-极化激元光吸收特性的光学半解析理论与数值计算。"
+      }
+    },
     "2611.12303": {
       "at": "2026-12-22T07:12:59.720881+00:00",
       "result": {
@@ -1194,397 +1291,6 @@
         "topic": "off_topic",
         "score": 1.0,
         "highlight_zh": "针对一维自旋晶格模型中原子级窄磁畴壁结构与稳定性的理论与自旋动力学模拟。"
-      }
-    },
-    "2612.13823": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "关于Kagome Hubbard模型中回路电流与电荷密度波机制的纯理论计算工作。"
-      }
-    },
-    "2612.13844": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": true,
-        "sample_form": "film",
-        "growth_method": "unknown",
-        "measurements": [
-          "KPFM"
-        ],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": true,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 2.0,
-        "highlight_zh": "研究MoS2/hBN/MoS2范德华异质结中的室温超润滑滑动铁电性与场效应器件应用。"
-      }
-    },
-    "2612.13846": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "关于量子计算与量子信息中提取自然量子态的纯理论协议框架研究，无真实块体样品制备与测量。"
-      }
-    },
-    "2612.13937": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "涉及2+1维量子场论中非可逆对称性缺陷与规范化相变的纯高能/凝聚态理论物理研究。"
-      }
-    },
-    "2612.14115": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "关于非相对论磁体中逆法拉第和逆棉花-穆顿效应的自旋点群对称性与数值微观模型计算研究。"
-      }
-    },
-    "2612.14196": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "关于铁电极化翻转调控带电节点面拓扑荷的对称性分析与DFT计算研究。"
-      }
-    },
-    "2612.14288": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "基于超冷原子交错磁性Hubbard模型的RPA三重态配对理论计算，无凝聚态块体实验。"
-      }
-    },
-    "2612.14459": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "结合格林函数与DMFT计算Haldane-Hubbard模型中反常霍尔与奈恩斯特效应的纯理论工作，缺乏样品实验。"
-      }
-    },
-    "2612.14460": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": true,
-        "sample_form": "polycrystal",
-        "growth_method": "unknown",
-        "measurements": [
-          "magnetization"
-        ],
-        "theta_CW": null,
-        "T_order": "720.0",
-        "frustration_index": null,
-        "room_temperature_relevant": true,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "基于第一性原理与蒙特卡洛模拟，并结合纳米颗粒磁化测量研究Ni-Co-Cu合金的催化相关磁有序。"
-      }
-    },
-    "2612.14666": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "二维SSH方格子交错磁体中拓扑磁振子手性选择边界态的理论计算与对称性分析，缺乏实际样品实验。"
-      }
-    },
-    "2612.14696": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "利用矩阵乘积态和转移矩阵分析长程反铁磁Ising链临界性的纯理论与数值计算工作。"
-      }
-    },
-    "2612.14721": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "螺旋磁结构粉末平均自旋翻转小角中子散射（SANS）截面的理论计算与解析/数值建模，无实验样品。"
-      }
-    },
-    "2612.14789": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "关于准周期人工自旋冰基态求解的算法与理论计算工作。"
-      }
-    },
-    "2612.14913": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": true,
-        "sample_form": "film",
-        "growth_method": "unknown",
-        "measurements": [
-          "photoluminescence"
-        ],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": false,
-        "topic": "peripheral",
-        "score": 3.0,
-        "highlight_zh": "利用扭角CrSBr二维异质结通过偏振分辨荧光光谱观察和调控层状反铁磁中的中间自旋翻转多态性。"
-      }
-    },
-    "2612.14927": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": true,
-        "sample_form": "polycrystal",
-        "growth_method": "solvothermal",
-        "measurements": [
-          "χ(T)",
-          "magnetization"
-        ],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": true,
-        "meets_physics_highlight": true,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": false,
-        "topic": "adjacent",
-        "score": 7.0,
-        "highlight_zh": "通过溶剂热法合成Fe2Ni基MOF材料，磁化率与磁化强度测量表明存在阻挫三核团簇交互作用，无长程序且基态为自旋单重态。"
-      }
-    },
-    "2612.15045": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 1.0,
-        "highlight_zh": "关于p型交错磁体α-MnTe中自旋轨道分裂驱动奈尔矢量重定向的第一性原理与对称性理论分析，无实验测量。"
-      }
-    },
-    "2612.15269": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": false,
-        "sample_form": "none",
-        "growth_method": "unknown",
-        "measurements": [],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": false,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": true,
-        "topic": "off_topic",
-        "score": 0.0,
-        "highlight_zh": "关于GW准粒子计算中等离子体极点近似适用性的第一性原理与理论研究。"
-      }
-    },
-    "2612.15430": {
-      "at": "2026-12-10T14:57:18.588487+00:00",
-      "result": {
-        "experimental": true,
-        "sample_form": "single crystal",
-        "growth_method": "unknown",
-        "measurements": [
-          "magnetization",
-          "RMCD",
-          "SNVM"
-        ],
-        "theta_CW": null,
-        "T_order": null,
-        "frustration_index": null,
-        "room_temperature_relevant": false,
-        "meets_measured_data": true,
-        "meets_physics_highlight": false,
-        "meets_feasible": false,
-        "thin_film_only_mbe": false,
-        "off_topic": false,
-        "topic": "peripheral",
-        "score": 5.0,
-        "highlight_zh": "利用SQUID磁学、RMCD和SNVM扫描磁针成像研究了二维MOF单晶微片中的亚铁磁序及磁矩反转行为。"
       }
     },
     "2612.15613": {
@@ -6004,7 +5710,691 @@
         "score": 9.0,
         "highlight_zh": "利用中子散射研究了非克拉默阻挫锯齿梯形化合物SrTm2O4单晶的磁激发谱与微观交换相互作用。"
       }
+    },
+    "2612.34820": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "STM"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 3.0,
+        "highlight_zh": "利用自旋极化STM在铁基超导体FeTe0.55Se0.45单晶的量子异常涡旋中检测到马约拉纳零能模的自旋极化与磁滞特性。"
+      }
+    },
+    "2612.34872": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "关于半满Repulsive Hubbard模型中无非对角长程序的严格数学物理证明。"
+      }
+    },
+    "2612.34902": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "STM"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 3.0,
+        "highlight_zh": "利用稀释制冷扫描隧道显微镜（STM）研究准一维自旋三重态超导体K2Cr3As3单晶中的拓扑配对与马约拉纳零能模。"
+      }
+    },
+    "2612.34950": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "film",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": true,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "peripheral",
+        "score": 3.0,
+        "highlight_zh": "光学成像技术研究，利用固体浸没透镜提高Pt/Co/MgO多层薄膜磁畴观测的空间分辨率。"
+      }
+    },
+    "2612.35044": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "纯理论探讨 kagome 金属中手性边缘模式的长距离传输与反常输运，无实验样品测量。"
+      }
+    },
+    "2612.35323": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "XAS",
+          "RIXS"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 3.0,
+        "highlight_zh": "利用XAS和RIXS对三层镍氧化物Pr4Ni3O10与La4Ni3O10的轨道杂化、电声耦合及磁激发进行对比研究，偏向超导/密度波体系光谱测量。"
+      }
+    },
+    "2612.35467": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "polycrystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "magnetization",
+          "thermodynamics",
+          "μSR",
+          "specific heat",
+          "ac susceptibility"
+        ],
+        "theta_CW": "-13.5",
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": true,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "core",
+        "score": 9.0,
+        "highlight_zh": "无序kagome晶格反铁磁体K2Co2Mg3Si12O30表现出无长程序及持续自旋动力学特征。"
+      }
+    },
+    "2612.35599": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "纯理论模型计算，采用动量混合Hatsugai-Kohmoto模型研究Hubbard团簇中的反铁磁与d波超导竞争。"
+      }
+    },
+    "2612.35601": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "纯理论研究，探讨SYK模型中的非平衡猝灭光谱与保形量子临界性。"
+      }
+    },
+    "2612.35639": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "纯理论与量子信息数学框架研究，无样品制备与实验测量。"
+      }
+    },
+    "2612.35655": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "纯理论模型计算，探讨分数量子陈绝缘体中多体能隙的增强机制。"
+      }
+    },
+    "2612.35673": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "结合自洽平衡计算与实时模拟，理论研究交错磁性超导体中的非线性太赫兹光谱与三次谐波响应。"
+      }
+    },
+    "2612.35834": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": true,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "adjacent",
+        "score": 7.0,
+        "highlight_zh": "在三维非共面反铁磁嵌层化合物 Co0.27TaS2 体材料中观测到内禀交换偏置效应，伴随自旋玻璃般的缓慢弛豫动力学。"
+      }
+    },
+    "2612.35869": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "关于二维费米超流与BEC-BCS交叉中涡旋功能重化组（FRG）的纯理论研究。"
+      }
+    },
+    "2612.36053": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 3.0,
+        "highlight_zh": "利用太赫兹泵浦探针光谱研究 kagome 铁磁外尔半金属 Co3Sn2S2 的非平衡磁化动力学，侧重超快光学测量。"
+      }
+    },
+    "2612.36168": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "关于无序锯齿形石墨烯纳米带与双脚电子梯中涌现Z2规范结构的数值模拟研究。"
+      }
+    },
+    "2612.36242": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "纯计算模拟工作，利用集群关联展开法研究金刚石中中性空位的自旋退相干机制。"
+      }
+    },
+    "2612.36268": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "探讨交错磁性光子晶体中的光传导理论与微波波段模拟，属于光子学器件领域。"
+      }
+    },
+    "2612.36276": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "纯理论相场模拟与神经网络Landau泛函研究，分析二氧化铪中的铁电畴壁动力学与开关特性。"
+      }
+    },
+    "2612.36487": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "transport",
+          "anomalous Hall effect"
+        ],
+        "theta_CW": null,
+        "T_order": "210.0",
+        "frustration_index": null,
+        "room_temperature_relevant": true,
+        "meets_measured_data": true,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "adjacent",
+        "score": 7.0,
+        "highlight_zh": "电子掺杂kagome反铁磁体Mn3-xCoxSn单晶中异常霍尔效应显著增强。"
+      }
+    },
+    "2612.36519": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "polycrystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "synchrotron XRD",
+          "PDF"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": true,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 5.0,
+        "highlight_zh": "利用高分辨同步辐射粉末衍射与PDF分析重新评估α-Fe2O3的晶体结构，探讨Morin转变与交错磁性对称性。"
+      }
+    },
+    "2612.36583": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "经典分子动力学模拟数值研究，探讨Si(001)衬底上Ge外延薄膜表面缺陷对位错核化的影响。"
+      }
+    },
+    "2612.36694": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "STM"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "adjacent",
+        "score": 6.0,
+        "highlight_zh": "结合STM实空间成像与动量空间散射特征，研究层状V2Se2O材料中的二维交错磁性与交织序。"
+      }
+    },
+    "2612.36703": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "基于玻尔兹曼形式与紧束缚模型的纯理论计算，推导拓扑绝缘体/交错磁体异质结界面的平面霍尔效应。"
+      }
+    },
+    "2612.36813": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "neutron diffraction",
+          "magnetoelectric response"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": true,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "core",
+        "score": 9.0,
+        "highlight_zh": "PT对称Cairo格子反铁磁体K2CoP2O7中实现了磁电对反铁磁畴的控制与线性磁电响应。"
+      }
+    },
+    "2612.36932": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "film",
+        "growth_method": "unknown",
+        "measurements": [
+          "MOKE",
+          "XMCD"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 3.0,
+        "highlight_zh": "非阻挫亚磁/铁磁薄膜体系，研究SmCo/TbCo非晶双层膜的磁各向异性与翻转特性。"
+      }
+    },
+    "2612.37046": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "resonant magnetic x-ray diffraction"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 5.0,
+        "highlight_zh": "利用超快共振磁X射线衍射研究反铁磁体GdRh2Si2在磁场下的变磁相变及超快磁振子动力学操控。"
+      }
+    },
+    "2612.37077": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 0.0,
+        "highlight_zh": "关于量子算法与量子干涉测量的纯理论计算研究，与凝聚态磁性实验无关。"
+      }
+    },
+    "2612.37180": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": false,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": false,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": true,
+        "topic": "off_topic",
+        "score": 1.0,
+        "highlight_zh": "纯理论研究多铁性中的三线性耦合机制，基于群论和第一性原理计算，无实验样品和测量数据。"
+      }
+    },
+    "2612.37230": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "single crystal",
+        "growth_method": "unknown",
+        "measurements": [
+          "small-angle neutron scattering"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": false,
+        "meets_measured_data": true,
+        "meets_physics_highlight": true,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "adjacent",
+        "score": 8.0,
+        "highlight_zh": "受挫四方反铁磁体EuGa2Al2中发现涡旋晶格、手性条纹等多种竞争双Q磁结构。"
+      }
+    },
+    "2612.37576": {
+      "at": "2026-12-23T06:47:47.643839+00:00",
+      "result": {
+        "experimental": true,
+        "sample_form": "none",
+        "growth_method": "unknown",
+        "measurements": [
+          "polarization"
+        ],
+        "theta_CW": null,
+        "T_order": null,
+        "frustration_index": null,
+        "room_temperature_relevant": true,
+        "meets_measured_data": true,
+        "meets_physics_highlight": false,
+        "meets_feasible": false,
+        "thin_film_only_mbe": false,
+        "off_topic": false,
+        "topic": "peripheral",
+        "score": 3.0,
+        "highlight_zh": "关于铁电电极化回线P(E)测量与虚假信号辨析的实验方法学指导文章。"
+      }
     }
   },
-  "last_successful_run": "2026-12-22T07:12:59.720881+00:00"
+  "last_successful_run": "2026-12-23T06:47:47.643839+00:00"
 }
