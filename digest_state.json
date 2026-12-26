@@ -302,6 +302,9 @@
     "2612.33721",
     "2612.34129",
     "2612.34803",
+    "2612.34820",
+    "2612.34902",
+    "2612.35323",
     "2612.35467",
     "2612.35834",
     "2612.36487",
@@ -310,8 +313,11 @@
     "2612.36813",
     "2612.37046",
     "2612.37230",
+    "2612.37576",
     "2612.38834",
     "2612.39047",
+    "2612.39161",
+    "2612.39220",
     "2612.39641",
     "2612.40156",
     "2612.40288",
@@ -608,7 +614,13 @@
     "A hidden stage of magnetic recovery revealed by the transition profile",
     "Symmetry lowering controls the Kerr response in altermagnetic V$_{1/3}$NbS$_2$",
     "Superconductivity above 90 K in pressurized infinite-layer LaNiO2 single crystals",
-    "Unconventional Spin Dynamics in the Superconducting State of Ultra-Clean UTe 2 with T c = 2.1 K"
+    "Unconventional Spin Dynamics in the Superconducting State of Ultra-Clean UTe 2 with T c = 2.1 K",
+    "Ferroelectric hysteresis measurements: the good, the bad, the ugly",
+    "Electronic evidence for intrinsic topological pairing in spin-triplet superconductor K2Cr3As3",
+    "Interfacial control of polar distortions in a ferromagnetic metal",
+    "Localized Majorana spintronics in the topological superconductor Fe(Te,Se)",
+    "Orbital hybridization, electron--phonon coupling and magnetic excitations in trilayer nickelates",
+    "Picosecond photoelastic response to terahertz coherent phonons in kagome semimetal Mn$_3$Sn"
   ],
   "pending": [
     {
@@ -6982,5 +6994,5 @@
       }
     }
   },
-  "last_successful_run": "2026-12-25T07:15:40.560757+00:00"
+  "last_successful_run": "2026-12-26T06:53:50.354689+00:00"
 }
